@@ -1,0 +1,248 @@
+{
+  "id": "2026-W49",
+  "weekStart": "2026-11-30",
+  "weekEnd": "2026-12-06",
+  "publishedAt": "2026-12-07T09:30:00+09:00",
+  "summary": "엔씨 '리니지M'이 12월 2일 대규모 업데이트 후 12월 3일 구글 플레이·앱스토어 양대 마켓 매출 1위에 182일 만에 복귀했고, 넥슨 MMORPG '템빨: 오버기어드'는 출시 직후 구글 매출 1위(11/29)에 오른 뒤 후속 업데이트 일정을 공개했다. 12월 1일 게임듀오 MMORPG '일랜시아 모바일'이 출시됐고, 호요버스 라이프 시뮬레이션 '쁘띠플래닛'은 12월 4일 글로벌 출시됐다. 업계에서는 중소 게임사 제작비 10% 세액공제 법안이 12월 2일 국회를 통과했고, 크래프톤은 GPU·AI 데이터센터에 5,270억 원 투자를 공시했으며, 엔씨는 텐센트와의 중국 퍼블리싱 계약금 1,375억 원을 공개했다. 글로벌에서는 AppMagic 기준 11월 모바일 게임 매출이 32억 달러(전년 대비 -18%)로 2019년 이후 가장 낮은 11월을 기록했고, 플레이티카의 약 15% 감원 보도와 PlayerUnknown Productions 파산 신청이 이어졌다.",
+  "sections": {
+    "launches_updates": [
+      {
+        "emoji": "⚔️",
+        "title": "템빨: 오버기어드 — 넥슨, 출시 첫 주 구글 매출 1위 후 업데이트 로드맵 공개",
+        "genre": "MMORPG",
+        "tag": "KR",
+        "status": "넥슨이 서비스하고 그레이게임즈가 개발한 '템빨: 오버기어드'가 11월 26일 한국·대만·홍콩·마카오에 PC·모바일로 출시된 뒤 11월 29일 구글 플레이 매출 1위에 올랐다(인벤 12/1 보도).",
+        "schedule": "12월 2일 편의성 업데이트 적용. 12월 9일 신규 지역 '뱀파이어의 도시'(60레벨 이상)와 '인마대전' 이벤트, 12월 23일 최대 50인 '헬가오' 레이드 추가 예정.",
+        "features": "12월 1일 라이브 방송에서 출시 초기 레벨 데이터를 공개했다(45레벨 도달 27%, 50레벨 6%, 53레벨 3%). 12월 2일 업데이트로 히든 퀘스트 처치 목표를 1,000마리에서 500마리로 줄이고 길드 창고를 100칸에서 200칸으로 늘렸다.",
+        "differentiation": "PC·모바일 크로스플랫폼으로 4개 지역에 동시 출시했고, 출시 일주일 만에 라이브 방송으로 이용자 지표를 공개하며 단기 업데이트 일정을 제시했다.",
+        "whyImportant": "출시 직후 매출 1위를 기록한 신작이 12월 2주 연속 콘텐츠 업데이트로 순위를 얼마나 유지하는지가 연말 MMORPG 경쟁 구도의 관전 포인트다.",
+        "sourceUrl": "https://www.gamevu.co.kr/news/articleView.html?idxno=62738"
+      },
+      {
+        "emoji": "🌾",
+        "title": "일랜시아 모바일 — 게임듀오, 12월 1일 PC·모바일 출시",
+        "genre": "MMORPG",
+        "tag": "KR",
+        "status": "게임듀오가 개발·운영하는 '일랜시아 모바일'이 12월 1일 PC와 모바일(안드로이드·iOS)로 출시됐다.",
+        "schedule": "12월 1일 정식 출시.",
+        "features": "전투 직업 7종과 생활 직업 8종, 필드 보스 3종을 갖췄고, 9,900원 멤버십 상품을 운영한다.",
+        "differentiation": "PC와 모바일(안드로이드·iOS)로 동시 출시했고, 전투 직업과 생활 직업을 함께 운영한다.",
+        "whyImportant": "연말 MMORPG 신작 경쟁 속에 '템빨: 오버기어드'·'리니지M'과 같은 장르에서 이용자를 확보해야 하는 출시 첫 주 성과가 관건이다.",
+        "sourceUrl": "https://www.gamemeca.com/view.php?gid=1784552"
+      },
+      {
+        "emoji": "🗡️",
+        "title": "리니지M — 엔씨, 12월 2일 대규모 업데이트로 기사·마법사 리뉴얼",
+        "genre": "MMORPG",
+        "tag": "KR",
+        "status": "엔씨소프트가 12월 2일 '리니지M'에 기사·마법사 클래스 리뉴얼과 신규 성장 시스템을 담은 업데이트를 적용했다.",
+        "schedule": "12월 2일 업데이트 적용.",
+        "features": "기사·마법사 클래스 리뉴얼, 신규 성장 시스템 '연성', 마스터 던전 '에오딘의 알현실'을 추가했다.",
+        "differentiation": "핵심 클래스 2종을 한 번에 리뉴얼해 기존 이용자의 육성 동기를 다시 끌어올렸다.",
+        "whyImportant": "업데이트 다음 날인 12월 3일 양대 마켓 매출 1위에 182일 만에 복귀했다(모바일인덱스 기준). 장수 IP가 대형 업데이트로 신작과 경쟁할 수 있음을 보여준다.",
+        "sourceUrl": "https://www.newspim.com/news/view/20261204000504"
+      },
+      {
+        "emoji": "🏰",
+        "title": "아주르 프로밀리아 — 넥슨, 출시 첫 주말 앱스토어·갤럭시스토어 인기 1위",
+        "genre": "서브컬처 스타일 RPG",
+        "tag": "KR",
+        "status": "넥슨이 서비스하고 만쥬게임즈가 개발한 '아주르 프로밀리아'가 11월 26일 출시 후 첫 주말 앱스토어·갤럭시스토어 인기 1위, 갤럭시스토어 매출 1위를 기록했다(인벤 12/1 보도).",
+        "schedule": "11월 26일 출시, 이번 주 첫 주말 성과 집계.",
+        "features": "게임와이 보도에 따르면 글로벌 사전예약자가 3,000만 명을 넘었다.",
+        "differentiation": "게임메카 종합 인기 순위(12/2)에서 서브컬처 부문 1위에 올랐다.",
+        "whyImportant": "같은 날 출시된 '템빨: 오버기어드'와 함께 넥슨의 11월 말 신작 2종이 서로 다른 이용자층에서 동시에 상위권에 올랐다.",
+        "sourceUrl": "https://www.inven.co.kr/webzine/news/?news=324019"
+      },
+      {
+        "emoji": "🔮",
+        "title": "미래시: 보이지 않는 미래 — 스마일게이트, 첫 CBT 참가자 모집",
+        "genre": "실시간 턴제 수집형 RPG",
+        "tag": "KR",
+        "status": "스마일게이트가 12월 4일 신작 '미래시: 보이지 않는 미래'의 첫 CBT 참가 신청을 열었다.",
+        "schedule": "12월 4일 CBT 모집 시작. 플랫폼과 테스트 일정은 디스코드·X로 추후 공지.",
+        "features": "실시간 턴제 전투 방식의 수집형 RPG다.",
+        "differentiation": "AGF 2026(12/4~6) 부스에서 코스어 런웨이로 CBT 모집을 알렸다.",
+        "whyImportant": "스마일게이트가 AGF 2026에서 서브컬처 신작으로 소개한 타이틀로, CBT 일정과 플랫폼 공개가 다음 단계다.",
+        "sourceUrl": "https://zdnet.co.kr/view/?no=20261204164041"
+      },
+      {
+        "emoji": "🪐",
+        "title": "쁘띠플래닛 — 호요버스, 12월 4일 글로벌 출시",
+        "genre": "라이프 시뮬레이션",
+        "tag": "GL",
+        "status": "호요버스가 12월 4일 '쁘띠플래닛'을 PC·iOS·안드로이드로 전 세계 출시했다. 글로벌 사전예약은 1,000만 명을 넘었다.",
+        "schedule": "12월 4일 출시. 닌텐도 스위치2 버전은 2027년 예정.",
+        "features": "부분 유료 라이프 시뮬레이션으로, 1,000종 이상의 의상·가구를 플레이만으로 얻을 수 있고 PC·모바일 진행이 연동된다.",
+        "differentiation": "호요버스가 기존 RPG 위주 라인업과 다른 라이프 시뮬레이션 장르로 내놓은 신작이다.",
+        "whyImportant": "대형 서브컬처 개발사가 라이프 시뮬레이션 시장에 들어오면서 해당 장르의 경쟁이 커질 전망이다.",
+        "sourceUrl": "https://www.pocketgamer.biz/hoyoverse-launches-petit-planet-worldwide/"
+      },
+      {
+        "emoji": "🦸",
+        "title": "My Hero Ultra Rumble — 반다이남코, 모바일 글로벌 출시",
+        "genre": "배틀로얄",
+        "tag": "GL",
+        "status": "반다이남코가 24인 배틀로얄 'My Hero Ultra Rumble'을 iOS·안드로이드로 전 세계 정식 출시했다(포켓게이머비즈·모바일게이머 12/4 보도).",
+        "schedule": "이번 주 모바일 글로벌 출시(정확한 출시일은 기사에 미기재).",
+        "features": "24명이 참여하는 배틀로얄 게임이다.",
+        "differentiation": "애니메이션 IP 기반 배틀로얄을 모바일로 확장했다.",
+        "whyImportant": "일본 애니메이션 IP 배틀로얄이 모바일에서 얼마나 자리 잡을지 지켜볼 사례다.",
+        "sourceUrl": "https://www.pocketgamer.biz/new-release-roundup-petit-planet-my-hero-ultra-rumble-tacet-and-more/"
+      }
+    ],
+    "chart_changes": [
+      {
+        "emoji": "👑",
+        "title": "'리니지M' 12/3 양대 마켓 매출 1위, 182일 만에 복귀",
+        "tag": "KR",
+        "body": "엔씨 '리니지M'이 12월 2일 기사·마법사 리뉴얼 업데이트 다음 날인 12월 3일 구글 플레이와 애플 앱스토어 매출 1위에 올랐다. 모바일인덱스 기준으로 6월 4일 이후 182일 만이다.",
+        "sourceUrl": "https://www.newspim.com/news/view/20261204000504"
+      },
+      {
+        "emoji": "📊",
+        "title": "주간(11/23~29) 통합 매출 '도깨비의세계' 7주 연속 1위",
+        "tag": "KR",
+        "body": "모바일인덱스 주간 통합 매출에서 카카오게임즈 '도깨비의세계'가 7주 연속 1위, 컴투스 '제우스: 오만의 신'이 2위를 지켰다. '승리의 여신: 니케'는 3위에서 5위로 내려갔다. '템빨: 오버기어드'는 4일 매출로 12위에 들었고 11월 30일 구글 일간 매출 1위에 올랐다.",
+        "sourceUrl": "https://www.gamevu.co.kr/news/articleView.html?idxno=62707"
+      },
+      {
+        "emoji": "🐱",
+        "title": "엔씨 '행성파괴 냥냐냥' 12/3 구글 인기 1위",
+        "tag": "KR",
+        "body": "10월 19일 출시된 엔씨의 모바일 캐주얼 게임 '행성파괴 냥냐냥'이 12월 3일 구글 플레이 인기 게임 순위 1위에 올랐다.",
+        "sourceUrl": "https://www.betanews.net/article/view/beta202612030166"
+      },
+      {
+        "emoji": "📉",
+        "title": "AppMagic 11월 모바일 게임 매출 32억 달러, 7년 만에 가장 낮은 11월",
+        "tag": "GL",
+        "body": "AppMagic 기준 11월 모바일 게임 매출(앱스토어·구글 플레이 순매출, D2C 제외)은 32억 달러로 전년 대비 18%, 전월 대비 9% 줄어 2019년 이후 가장 낮은 11월을 기록했다. 매출 1위는 '로블록스'(7,840만 달러)였다. 'Honor of Kings'는 전월 대비 39% 줄어 올해 처음 1위를 내줬다.",
+        "sourceUrl": "https://www.pocketgamer.biz/november-2026-mobile-game-charts/"
+      },
+      {
+        "emoji": "🍬",
+        "title": "'캔디크러쉬사가' 누적 인앱 매출 150억 달러 돌파",
+        "tag": "GL",
+        "body": "센서타워에 따르면 킹의 '캔디크러쉬사가'가 11월 23일 앱스토어·구글 플레이 누적 인앱 매출 약 150억 달러를 넘었다. 출시 약 14.1년 만으로, 최근 12개월 매출은 약 15억 달러, 누적 다운로드는 약 19억 4,000만 건이다.",
+        "sourceUrl": "https://www.pocketgamer.biz/candy-crush-saga-crosses-15bn-in-lifetime-in-app-revenue/"
+      }
+    ],
+    "industry_news": [
+      {
+        "emoji": "🏛️",
+        "title": "중소 게임사 제작비 10% 세액공제, 12/2 국회 본회의 통과",
+        "tag": "KR",
+        "body": "게임콘텐츠 제작비 세액공제를 신설한 조세특례제한법 개정안이 12월 2일 국회 본회의를 통과했다. 중소기업 공제율은 10%로, 2027년 1월 1일 이후 발생하는 제작비부터 적용한다. 출시 후 라이브 서비스 단계의 업데이트·유지보수 비용은 제외되며, 영상콘텐츠·웹툰의 중소기업 공제율 15%보다 낮다.",
+        "sourceUrl": "https://www.inven.co.kr/webzine/news/?news=324128"
+      },
+      {
+        "emoji": "🖥️",
+        "title": "크래프톤, GPU·AI 데이터센터에 5,270억 원 투자 공시",
+        "tag": "KR",
+        "body": "크래프톤이 12월 1일 GPU 및 부대설비 취득에 2,770억 원, 신설법인 '크래프톤그리드(KRAFTON GRID)' 출자에 2,500억 원 등 총 5,270억 원 투자를 공시했다. 크래프톤그리드 대표는 이용민이며 크래프톤이 지분 100%를 갖는다. GPU 최종 취득 예정일은 2027년 6월 30일이다.",
+        "sourceUrl": "https://www.inven.co.kr/webzine/news/?news=324027"
+      },
+      {
+        "emoji": "🇨🇳",
+        "title": "엔씨, 텐센트 중국 퍼블리싱 계약금 1,375억 원 공개",
+        "tag": "KR",
+        "body": "엔씨소프트가 2021년 텐센트와 맺은 중국 퍼블리싱 계약 금액(1억 1,750만 달러, 약 1,375억 원)을 정정공시로 공개했다. '리니지M'·'리니지2M'·'블레이드 & 소울2' IP가 대상이며, 정정 사유는 '리니지M' 중국 출시일 결정이다. 출시 시점이 2027년 1월 초라는 것은 [추정]이다.",
+        "sourceUrl": "https://www.inven.co.kr/webzine/news/?news=324223"
+      },
+      {
+        "emoji": "🍁",
+        "title": "넥슨, 김창섭 메이플본부장 선임",
+        "tag": "KR",
+        "body": "넥슨이 12월 1일 김창섭 메이플본부 부본부장을 본부장으로 승진 선임했다. '메이플스토리' IP 개발·서비스를 총괄하며 국내 '메이플스토리' 디렉터 직도 유지한다. 2월부터는 강대현 공동대표가 본부장을 겸임해 왔다.",
+        "sourceUrl": "https://www.inven.co.kr/webzine/news/?news=324012"
+      },
+      {
+        "emoji": "🍪",
+        "title": "데브시스터즈, 신규 프로젝트 '블러드문' 개발 중단",
+        "tag": "KR",
+        "body": "데브시스터즈가 신규 프로젝트 '블러드문' 개발을 정리하기로 했다. 2023년부터 약 3년간 '쿠키런: 킹덤' PD를 맡았던 김이환 PD도 퇴사했다. 프로젝트의 장르와 플랫폼은 공개된 적이 없다.",
+        "sourceUrl": "https://www.inven.co.kr/webzine/news/?news=324028"
+      },
+      {
+        "emoji": "💳",
+        "title": "넷마블-카카오그룹, 원화 스테이블코인 게임 결제 MOU",
+        "tag": "KR",
+        "body": "넷마블이 카카오·카카오뱅크·카카오페이와 원화 스테이블코인 발행·유통, 게임 내 결제, 전자지갑·계좌 연동 협력을 위한 업무협약을 맺었다.",
+        "sourceUrl": "https://www.lcnews.co.kr/news/articleView.html?idxno=212375"
+      },
+      {
+        "emoji": "📜",
+        "title": "중국 외자판호 7종 발급, '귀혼'·'라테일: 클래식' 포함",
+        "tag": "KR",
+        "body": "중국 국가신문출판서가 11월 30일 외자판호 7종을 발급했다. 엠게임 '귀혼'과 액토즈소프트 '라테일' IP 기반 '라테일: 클래식'이 포함됐다.",
+        "sourceUrl": "https://www.inven.co.kr/webzine/news/?news=323995"
+      },
+      {
+        "emoji": "✂️",
+        "title": "플레이티카, 직원 약 15% 감원 보도",
+        "tag": "GL",
+        "body": "이스라엘 매체 칼칼리스테크에 따르면 플레이티카가 직원 약 15%(약 400명)를 감원한다. 1월 약 500명에 이은 올해 두 번째 대규모 감원이며, 경영진은 AI 도구 성숙과 게임별 실적 편차를 이유로 들었다. 회사 공식 발표가 아닌 보도 기준이다.",
+        "sourceUrl": "https://www.pocketgamer.biz/playtika-to-lay-off-15-of-employees/"
+      },
+      {
+        "emoji": "🧯",
+        "title": "브렌던 그린의 PlayerUnknown Productions 파산 신청",
+        "tag": "GL",
+        "body": "'배틀그라운드' 창시자 브렌던 그린의 스튜디오 PlayerUnknown Productions가 네덜란드에서 파산을 신청했다. 2019년 크래프톤의 PUBG 스페셜 프로젝트로 출발했으며, 크래프톤은 재정 지원을 이어왔지만 과반 지분은 갖고 있지 않았다. 'Prologue: Go Wayback'의 저조한 매출과 신규 투자 유치 실패가 이유로 제시됐다.",
+        "sourceUrl": "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy"
+      },
+      {
+        "emoji": "🧩",
+        "title": "튀르키예 퍼즐 개발사 Machina Games, 525만 달러 시드 투자 유치",
+        "tag": "GL",
+        "body": "Lion Studios 출신이 세운 모바일 퍼즐 게임 개발사 Machina Games가 E2VC·Arcadia·Play Ventures에서 525만 달러 규모 시드 투자를 받았다.",
+        "sourceUrl": "https://www.pocketgamer.biz/machina-games-raises-525m-seed-round-to-develop-puzzle-games/"
+      }
+    ],
+    "marketing_community": [
+      {
+        "emoji": "🍔",
+        "title": "블루 아카이브 × 맘스터치 네 번째 컬래버",
+        "tag": "KR",
+        "body": "넥슨 '블루 아카이브'가 맘스터치와 네 번째 크리스마스 컬래버를 이달 27일까지 전국 매장에서 진행한다. '산타의 파티 세트' 등 세트 3종을 판매하고 히나·아코·이오리·치나츠 일러스트를 적용했으며, 특별 매장 13곳을 운영한다.",
+        "sourceUrl": "https://sateconomy.co.kr/news/view/1065610053887507"
+      },
+      {
+        "emoji": "🎌",
+        "title": "AGF 2026(12/4~6) 킨텍스, 게임사 대거 참가",
+        "tag": "KR",
+        "body": "12월 4~6일 일산 킨텍스 제1전시장에서 열린 AGF 2026에 엔씨('아스트라에 오라티오' PC 버전 첫 공개), 넥슨('파레이돌리아' 한국어 빌드 첫 공개), 스마일게이트('카오스 제로 나이트메어' 1주년 DJ 라이브, '미래시' 코스어 런웨이), 넷마블('페이트/그랜드 오더' 한국 서비스 9주년 부스)이 참가했다. 오전 중 시연 대기가 마감될 만큼 관람객이 몰렸다.",
+        "sourceUrl": "https://www.inven.co.kr/webzine/news/?news=324243"
+      },
+      {
+        "emoji": "📱",
+        "title": "넥슨·삼성전자 '플레이커넥트' 공개",
+        "tag": "KR",
+        "body": "넥슨 계정을 갤럭시 기본 앱(메시지·연락처·캘린더 등)과 연동하는 서비스다. 1차로 '메이플스토리M'·'마비노기 모바일' 등 6종을 연동하며, 오는 21일 갤럭시 S26 대상 CBT를 거쳐 2027년 1분기 국내 정식 출시를 목표로 한다.",
+        "sourceUrl": "https://www.inven.co.kr/webzine/news/?news=324109"
+      },
+      {
+        "emoji": "🛡️",
+        "title": "카카오게임즈 '오딘Q: 발키리스콜' 티저 공개",
+        "tag": "KR",
+        "body": "카카오게임즈가 라이온하트 스튜디오의 언리얼 엔진5 기반 MMORPG '오딘Q: 발키리스콜' 티저를 공개했다. 2027년 1월 출시를 목표로 한국·대만·일본 사전예약을 연말에 시작할 예정이다(정확한 날짜는 [추정] 12월 29일).",
+        "sourceUrl": "https://www.viva100.com/article/20261201500565"
+      },
+      {
+        "emoji": "🎩",
+        "title": "'Monopoly Go!' 크리스 에반스·스칼렛 요한슨 캠페인",
+        "tag": "GL",
+        "body": "스코플리가 'Monopoly Go!' 신규 캠페인 'Friendship Pays'(우정이 돈이 된다)를 시작했다. 크리스 에반스·스칼렛 요한슨이 출연하고 윌 페럴이 미스터 모노폴리로 돌아왔으며, 영상은 30편이 넘는다. 12월 3일 첫 편을 공개했고, 12월 6일 NBC 선데이 나이트 풋볼 중계에서 신규 편을 방영했다.",
+        "sourceUrl": "https://www.pocketgamer.biz/chris-evans-and-scarlett-johansson-reunite-for-new-monopoly-go-campaign/"
+      },
+      {
+        "emoji": "🏆",
+        "title": "애플 2026 앱스토어 어워드 발표",
+        "tag": "GL",
+        "body": "애플이 2026 앱스토어 어워드를 발표했다. 아이폰 올해의 게임은 'Ball x Pit', 아이패드 올해의 게임은 '명일방주: 엔드필드(Arknights: Endfield)', 애플 아케이드 올해의 게임은 'PowerWash Simulator'다.",
+        "sourceUrl": "https://www.pocketgamer.biz/apple-reveals-winners-of-the-2026-app-store-awards/"
+      }
+    ]
+  }
+}
