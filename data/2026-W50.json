@@ -1,0 +1,241 @@
+{
+  "id": "2026-W50",
+  "weekStart": "2026-12-07",
+  "weekEnd": "2026-12-13",
+  "publishedAt": "2026-12-14T09:30:00+09:00",
+  "summary": "모바일인덱스 12월 첫째 주(11/30~12/6) 통합 매출에서 엔씨 '리니지M'이 1위에 오르며 카카오게임즈 '도깨비의세계'의 7주 연속 1위가 끝났지만, '도깨비의세계'는 12월 9일 구글 플레이 매출 1위를 다시 차지했다. 신작으로는 세시소프트 무협 MMORPG '천상비M2'(12/8)와 플레이웍스 MMORPG '다크에덴R'(12/10)이 사전예약 100만 명을 넘겨 출시됐고, 넥슨 '템빨: 오버기어드'는 12월 9일 첫 차원 던전 '뱀파이어의 도시'를 추가했다. 업계에서는 넥슨이 12월 9일 이사회에서 강대현 넥슨코리아 공동대표를 차기 대표로 내정했고, 펄어비스 '붉은사막'이 TGA 2026 '최고의 커뮤니티 지원' 부문을 수상했다. 글로벌에서는 Stillfront가 북미 사업을 Deca Games에 3,000만 달러에 매각하기로 했고, 텐센트가 Ubisoft에 4억 4,800만 유로를 추가 투자했으며, AppMagic 11월 글로벌 모바일 게임 매출 1위는 Roblox(7,700만 달러)였다.",
+  "sections": {
+    "launches_updates": [
+      {
+        "emoji": "🗡️",
+        "title": "천상비M2 — 세시소프트, 무협 MMORPG 12월 8일 정식 출시",
+        "genre": "무협 MMORPG",
+        "tag": "KR",
+        "status": "지앤아이소프트가 개발하고 세시소프트가 서비스하는 '천상비M2'가 12월 8일 오후 3시 PC·모바일로 정식 출시됐다. 출시 전날인 12월 7일 오전 11시부터 캐릭터 사전 생성을 진행했다.",
+        "schedule": "12월 8일 정식 출시. 출시 다음 날인 12월 9일 구글 플레이 인기 1위에 올랐다(게임메카 보도).",
+        "features": "검·도·창·조 4개 직업, 실시간 성장 구조인 'RTG(Real Time Growth)' 시스템, 정파/사파 진영과 방파(길드) 콘텐츠를 갖췄다. 사전예약 100만 명을 돌파했다(Inven Global 보도).",
+        "differentiation": "정파·사파 진영 대립을 내세운 무협 세계관 MMORPG로, PC·모바일 크로스플랫폼으로 출시됐다.",
+        "whyImportant": "'템빨: 오버기어드'·'일랜시아 모바일'에 이어 12월 MMORPG 신작이 연달아 나오면서, 인기 순위 상위권이 매출 순위로 이어지는지가 관전 포인트다.",
+        "sourceUrl": "https://www.inven.co.kr/webzine/news/?news=324332"
+      },
+      {
+        "emoji": "🧛",
+        "title": "다크에덴R — 원작 IP 기반 MMORPG 12월 10일 출시",
+        "genre": "MMORPG",
+        "tag": "KR",
+        "status": "플레이웍스가 원작 '다크에덴' IP를 기반으로 만든 '다크에덴R'이 12월 10일 구글 플레이·앱스토어·원스토어와 자체 PC 클라이언트로 출시됐다. 사전예약 100만 명을 넘겼다.",
+        "schedule": "12월 10일 정식 출시.",
+        "features": "원작(2002년 출시)의 슬레이어 대 뱀파이어 종족 대립 구도를 이어받았고, 서버 간 매칭을 도입했다. '다크에덴M'을 8년간 서비스한 경험을 반영했다고 밝혔다.",
+        "differentiation": "20년 넘은 PC MMORPG IP를 모바일·PC로 다시 내놓은 IP 리메이크로, 종족 간 대립 PvP를 핵심으로 내세운다.",
+        "whyImportant": "'일랜시아 모바일'(넥슨 리플레이)처럼 오래된 PC 온라인 게임 IP를 되살린 신작이 이번 달에 연이어 나와 올드 IP 수요를 가늠할 수 있다.",
+        "sourceUrl": "https://www.gamemeca.com/view.php?gid=1785285"
+      },
+      {
+        "emoji": "⚔️",
+        "title": "템빨: 오버기어드 — 첫 차원 던전 '뱀파이어의 도시' 업데이트(12/9)",
+        "genre": "MMORPG",
+        "tag": "KR",
+        "status": "넥슨이 서비스하고 그레이게임즈가 개발한 '템빨: 오버기어드'가 12월 9일 업데이트로 게임 내 첫 차원 던전 '뱀파이어의 도시'(60레벨 이상)를 추가했다.",
+        "schedule": "화·목·토 12시 모래폭풍 10분 뒤 특정 차원에 입구가 열려 당일 자정까지 입장할 수 있다. 화요일 13번 도시(보스 엘핀스톤), 목요일 9번 도시(보스 티라멧), 토요일은 격주 교대. 앞서 예고한 최대 50인 레이드는 12월 23일 예정.",
+        "features": "보스전은 당일 21시부터 '뱀파이어의 저택 입장 열쇠' 1개를 소모한다. 보상은 파괴의 허리띠·나태의 목걸이·뱀파이어의 반지 등 장비와 보옥, 뱀파이어 펫이다.",
+        "differentiation": "요일·시간을 정해 여는 이벤트형 던전으로, 출시 2주 차에 고레벨 이용자용 콘텐츠를 바로 추가했다.",
+        "whyImportant": "출시 직후 구글 매출 1위였던 이 게임은 12월 8일 6위, 12월 9일 5위로 내려왔다(모바일인덱스·구글 플레이 기준 보도). 이번 업데이트와 12월 23일 레이드로 순위를 되찾을지 지켜볼 만하다.",
+        "sourceUrl": "https://www.gamevu.co.kr/news/articleView.html?idxno=63014"
+      },
+      {
+        "emoji": "🛡️",
+        "title": "세븐나이츠 리버스 — 1.5주년 업데이트, 신규 전설 영웅 '기드온'(12/10)",
+        "genre": "수집형 RPG",
+        "tag": "KR",
+        "status": "넷마블넥서스가 개발하고 넷마블이 서비스하는 '세븐나이츠 리버스'가 12월 10일 1.5주년 기념 'Re:BIRTH Day - 앙코르' 업데이트를 적용했다.",
+        "schedule": "신규 전설 영웅 '기드온' 픽업은 12월 24일까지.",
+        "features": "'심연의 사도' 소속 만능형 영웅 '기드온'을 추가했고, 성장 이벤트로 픽업 소환권 20장을 준다. 7일 출석 시 6성 카르마·린 전용 장비를 지급하고, 카르마 리메이크와 코스튬 2종(카구라 '순백의 맹세', 데이지 '해피 엔딩')을 추가했다.",
+        "differentiation": "기념일 업데이트에 신규 영웅·기존 영웅 리메이크·출석 보상을 한꺼번에 묶었다.",
+        "whyImportant": "넷마블 주력 수집형 RPG의 연말 기념 업데이트로, 연말 매출 순위에 어떤 영향을 주는지 볼 만하다.",
+        "sourceUrl": "https://www.inven.co.kr/webzine/news/?news=324434"
+      },
+      {
+        "emoji": "🏰",
+        "title": "검은사막 모바일 — '칼페온 연회'(12/13)에서 신규 클래스·지역 일정 공개",
+        "genre": "MMORPG",
+        "tag": "KR",
+        "status": "펄어비스가 12월 13일 수원메쎄에서 약 100명이 참석한 오프라인 행사 '2026 검은사막 모바일 칼페온 연회'를 열고 업데이트 일정을 발표했다.",
+        "schedule": "신규 클래스 '에이전트'와 신규 지역 '울루키타'(전투력 12만 이상) 12월 15일 전 지역 적용. '검은 모래 잔영'은 국내 12월 15일·글로벌 12월 29일, '하이퍼 부스트 월드' 12월 29일, '흑봉황의 둥지' 1월 26일, 아토락시온 '요루나키아' 2월 16일.",
+        "features": "신규 클래스와 지역을 다음 주에 바로 적용하고, 2월까지의 업데이트 로드맵을 한꺼번에 공개했다.",
+        "differentiation": "이용자 초청 오프라인 행사에서 약 두 달 치 업데이트 일정을 날짜까지 공개했다.",
+        "whyImportant": "장기 서비스 MMORPG가 연말·연초 대형 업데이트를 몰아서 내놓는 사례로, 12월 15일 적용 후 반응을 볼 만하다.",
+        "sourceUrl": "https://www.inven.co.kr/webzine/news/?news=324530"
+      },
+      {
+        "emoji": "🎯",
+        "title": "Dead Account: Two Blue Flames — 동남아 4개국 소프트런칭",
+        "genre": "팀 로그라이트(출처 표기)",
+        "tag": "GL",
+        "status": "Ian Games·스마일게이트(Smilegate)의 'Dead Account: Two Blue Flames'가 필리핀·말레이시아·싱가포르·인도네시아에서 소프트런칭하고 사전등록을 열었다(mobilegamer.biz 12/11 신작 다이제스트).",
+        "schedule": "소프트런칭 진행 중. 글로벌 정식 출시일은 공개되지 않았다.",
+        "features": "출처는 팀 단위로 진행하는 로그라이트로 소개했다.",
+        "differentiation": "한국 퍼블리셔가 관여한 신작을 동남아 시장에서 먼저 시험하는 소프트런칭 방식이다.",
+        "whyImportant": "국내 게임사의 해외 선(先)테스트 사례로, 정식 출시 지역·일정 발표를 지켜볼 만하다.",
+        "sourceUrl": "https://mobilegamer.biz/new-game-digest-lost-order-silver-palace-another-new-century-beta-dispatch-bugsnax-gothic-ii-more/"
+      },
+      {
+        "emoji": "🌲",
+        "title": "Don't Starve: Newhome — 텐센트, 중국 출시",
+        "genre": "생존 [추정, 원작 IP 기준]",
+        "tag": "GL",
+        "status": "텐센트가 'Don't Starve' IP 모바일 게임 'Don't Starve: Newhome'을 중국에 출시했다(mobilegamer.biz 12/11 신작 다이제스트).",
+        "schedule": "중국 출시. 중국 외 지역 출시 일정은 기사에 없다.",
+        "features": "출처에는 중국 출시 사실만 나와 있고 세부 콘텐츠·성과 수치는 없다.",
+        "differentiation": "글로벌 인디 IP를 텐센트가 모바일로 만들어 중국에 먼저 내놓았다.",
+        "whyImportant": "중국 대형 퍼블리셔의 해외 IP 모바일화 흐름을 보여주는 사례다.",
+        "sourceUrl": "https://mobilegamer.biz/new-game-digest-lost-order-silver-palace-another-new-century-beta-dispatch-bugsnax-gothic-ii-more/"
+      }
+    ],
+    "chart_changes": [
+      {
+        "emoji": "👑",
+        "title": "모바일인덱스 12월 첫째 주 통합 매출: '리니지M' 1위, '도깨비의세계' 7주 연속 1위 끝나",
+        "tag": "KR",
+        "body": "모바일인덱스 11월 30일~12월 6일 구글·애플·원스토어 통합 추정 매출 순위에서 엔씨 '리니지M'이 전주 9위에서 1위로 올랐다. 7주 연속 1위였던 '도깨비의세계'는 2위, '템빨: 오버기어드'는 전주 12위에서 3위가 됐고, 'WOS: 화이트아웃 서바이벌'(4위)·'제우스: 오만의 신'(5위)이 뒤를 이었다. '젠레스 존 제로'는 전주 100위에서 10위로 뛰었다.",
+        "sourceUrl": "https://www.gamevu.co.kr/news/articleView.html?idxno=63015"
+      },
+      {
+        "emoji": "🔁",
+        "title": "'도깨비의세계', 12월 9일 구글 매출 1위 탈환",
+        "tag": "KR",
+        "body": "12월 9일 구글 플레이 매출 순위에서 카카오게임즈 '도깨비의세계'가 지난주 3위에서 1위로 올라섰다. '리니지M' 2위, '제우스: 오만의 신' 3위, '젠레스 존 제로' 4위, '템빨: 오버기어드' 5위였고, '일랜시아 모바일'은 8위로 처음 10위권에 들었다.",
+        "sourceUrl": "https://www.gamey.kr/news/articleView.html?idxno=3020320"
+      },
+      {
+        "emoji": "📊",
+        "title": "'일랜시아 모바일', 출시 1주 만에 양대 마켓 매출 6위",
+        "tag": "KR",
+        "body": "넥슨 IP 개방 프로젝트 '넥슨 리플레이' 첫 작품으로 게임듀오가 개발·서비스하는 '일랜시아 모바일'(12/1 출시)이 12월 7일 기준 구글 플레이·애플 앱스토어 매출 모두 6위를 기록했다. 출시 직후에는 애플 매출 2위까지 올랐다.",
+        "sourceUrl": "https://www.techm.kr/news/articleView.html?idxno=158134"
+      },
+      {
+        "emoji": "🌍",
+        "title": "AppMagic 11월 글로벌 모바일 게임 매출: Roblox 1위, Monopoly Go 2위",
+        "tag": "GL",
+        "body": "AppMagic 인앱결제 기준 11월 글로벌 매출은 Roblox 7,700만 달러, Monopoly Go 7,300만 달러, Gossip Harbor 7,000만 달러, Honor of Kings 6,300만 달러(10월 1억 400만 달러) 순이었다. Pokémon Go는 약 5,000만 달러로 7위(8계단 상승)였고, 10위권 밖에서는 '붕괴: 스타레일'이 2,600만 달러(51계단 상승), '승리의 여신: 니케'가 1,900만 달러(55계단 상승)를 기록했다.",
+        "sourceUrl": "https://mobilegamer.biz/novembers-top-grossing-mobile-game-chart-roblox-monopoly-go-gossip-harbor-honor-of-kings-more/"
+      },
+      {
+        "emoji": "🧩",
+        "title": "센서타워 1~11월 분석: 시장 -4.9% 속 퍼즐 장르만 +15%",
+        "tag": "GL",
+        "body": "pocketgamer.biz 기고문이 인용한 센서타워 데이터에 따르면 2026년 1~11월 글로벌 모바일 게임 인앱 지출은 전년 대비 4.9%, 다운로드는 10% 줄었다. 퍼즐 장르 매출은 15% 늘어 점유율이 2024년 15.5%에서 20.7%로 올랐고, 그중 머지-2(Merge-2) 매출은 27억 달러(+81%)였다. 전략·RPG는 각각 14% 줄었다.",
+        "sourceUrl": "https://www.pocketgamer.biz/the-mobile-games-market-in-2026-why-puzzle-is-growing-while-the-market-declines/"
+      }
+    ],
+    "industry_news": [
+      {
+        "emoji": "👔",
+        "title": "넥슨, 차기 대표에 강대현 넥슨코리아 공동대표 내정",
+        "tag": "KR",
+        "body": "넥슨(일본법인) 이사회가 12월 9일 강대현 넥슨코리아 공동대표를 차기 대표로 내정했다. 2027년 3월 정기 주주총회·이사회를 거쳐 공식 선임되며, 이정헌 대표는 주총 이후 이사 겸 고문으로 남는다. 넥슨코리아 후임 대표는 추후 발표한다.",
+        "sourceUrl": "https://zdnet.co.kr/view/?no=20261209162957"
+      },
+      {
+        "emoji": "🏆",
+        "title": "펄어비스 '붉은사막', TGA 2026 '최고의 커뮤니티 지원' 수상",
+        "tag": "KR",
+        "body": "펄어비스 '붉은사막'이 12월 10일(현지시간) 미국 LA 피콕 시어터에서 열린 더 게임 어워드(TGA) 2026에서 '최고의 커뮤니티 지원' 부문을 수상했다. 국내 본사 개발작의 TGA 수상은 2017년 배틀그라운드 이후 9년 만이라는 분석이 나왔다.",
+        "sourceUrl": "https://www.gamey.kr/news/articleView.html?idxno=3020339"
+      },
+      {
+        "emoji": "🏛️",
+        "title": "강유정 문체부 장관 후보자 청문회, 게임 제작비 세액공제 확대 언급",
+        "tag": "KR",
+        "body": "강유정 문화체육관광부 장관 후보자는 12월 11일 국회 문체위 인사청문회에서 게임 제작비 세액공제에 대해 \"적용 대상 확대·공제율 상향을 위해 지속적으로 노력하겠다\"고 답했다. 판호 예측 가능성 제고, 지역 게임산업 지원, 게임 투자 펀드·인디게임 지원 확대도 언급했다.",
+        "sourceUrl": "https://inven.co.kr/webzine/news/?news=324521"
+      },
+      {
+        "emoji": "📉",
+        "title": "넷마블에프앤씨, 가상 걸그룹 '메이브' 사실상 종료·VFX 스튜디오 매각 추진",
+        "tag": "KR",
+        "body": "넷마블에프앤씨 자회사 메타버스엔터테인먼트가 가상 걸그룹 '메이브(MAVE:)' 프로젝트를 사실상 종료하고, 2021년 140억 원에 부지를 사 지은 안양 VFX 스튜디오 매각을 추진한다(12/9~10 보도). 메타버스엔터테인먼트의 2026년 1~9월 매출은 2,725만 원, 순손실은 8억 4,184만 원이다.",
+        "sourceUrl": "https://www.metroseoul.co.kr/article/20261210500116"
+      },
+      {
+        "emoji": "🔫",
+        "title": "엔씨 '신더시티', 2027년 3월 스팀 글로벌 CBT 발표",
+        "tag": "KR",
+        "body": "엔씨소프트(개발 빅파이어게임즈)가 TGA 2026에서 '신더시티' 전투 트레일러를 공개하고 2027년 3월 스팀 글로벌 CBT를 진행한다고 밝혔다.",
+        "sourceUrl": "https://getnews.co.kr/news/articleView.html?idxno=890469"
+      },
+      {
+        "emoji": "🤝",
+        "title": "Stillfront, 북미 사업을 Deca Games에 3,000만 달러에 매각",
+        "tag": "GL",
+        "body": "Stillfront가 12월 9일 Candywriter('BitLife')·Storm8·Kixeye·Simutronics·Super Free Games 등 북미 사업을 Embracer 산하 Deca Games에 3,000만 달러에 매각한다고 발표했다. 거래는 2026년 말 마무리 예정이며, 소프트런칭 중이던 'Supremacy: Warhammer 40,000'은 취소하고 약 820만 달러를 상각했다.",
+        "sourceUrl": "https://mobilegamer.biz/embracer-owned-deca-to-acquire-stillfronts-north-american-business-for-30m/"
+      },
+      {
+        "emoji": "💶",
+        "title": "텐센트, Ubisoft에 4억 4,800만 유로 추가 투자",
+        "tag": "GL",
+        "body": "텐센트가 12월 11일 Ubisoft에 4억 4,800만 유로를 추가 투자한다고 밝혔다. Vantage Studios에 3억 5,000만 유로, Ubisoft 본사에 9,800만 유로를 넣으며, 투자 후 Vantage 지분은 29.56%(전환사채 전환 시 32.53%)가 된다.",
+        "sourceUrl": "https://www.pocketgamer.biz/tencent-invests-another-448-million-into-assassins-creed-maker-ubisoft/"
+      },
+      {
+        "emoji": "🎲",
+        "title": "영국 정부, 아동 대상 확률형 아이템(루트박스) 보호 강화 요구",
+        "tag": "GL",
+        "body": "영국 문화부(DCMS)는 12월 7일 업계와 4개 항목의 아동 보호 강화 계획에 합의했다고 밝혔고, 이행은 영국 게임산업협회(Ukie)가 맡는다. 조사 대상 아동의 45%가 확률형 아이템에 돈을 쓴 경험이 있었다.",
+        "sourceUrl": "https://www.pocketgamer.biz/uk-government-demands-stronger-loot-box-protections-for-children/"
+      },
+      {
+        "emoji": "💰",
+        "title": "AI 게임 플랫폼 Astrocade, 시리즈 B 6,000만 달러 유치",
+        "tag": "GL",
+        "body": "AI 기반 게임 플랫폼 Astrocade가 12월 11일 Sequoia·Peak XV 공동 주도로 시리즈 B 6,000만 달러를 유치했다(누적 1억 2,500만 달러). 회사는 월간 이용자가 5월 500만 명에서 10월 1,500만 명으로 늘었다고 밝혔다.",
+        "sourceUrl": "https://www.pocketgamer.biz/ai-powered-games-platform-astrocade-raises-60m/"
+      },
+      {
+        "emoji": "✂️",
+        "title": "Playrix, 인력 약 4,500명에서 900명 미만으로 감축 추진 보도",
+        "tag": "GL",
+        "body": "mobilegamer.biz는 12월 7일 익명 소스를 인용해 Playrix가 2022년 1월 정점이던 약 4,500명의 인력을 700~900명 수준으로 줄이고 있다고 보도했다. 회사는 답변하지 않았다(회사 공식 발표 아님).",
+        "sourceUrl": "https://mobilegamer.biz/playrix-quietly-slashes-workforce-as-it-aims-to-get-from-4500-staff-to-under-900/"
+      }
+    ],
+    "marketing_community": [
+      {
+        "emoji": "📺",
+        "title": "넷마블 '마구마구 2026' x tvN 드라마 '기프트' 컬래버",
+        "tag": "KR",
+        "body": "넷마블 '마구마구 2026'이 tvN 드라마 '기프트'와 컬래버를 진행한다(12/10 보도). 출석 보상으로 극 중 '덕천고' 유니폼을 주고, 시청 인증 시 선수영입권픽업상자 5개를 지급하며, 게임 내 구장 전광판에 드라마를 노출한다. 이벤트는 2027년 1월 14일까지.",
+        "sourceUrl": "https://www.gamemeca.com/view.php?gid=1785294"
+      },
+      {
+        "emoji": "🎻",
+        "title": "'승리의 여신: 니케' 제3회 오케스트라 공연 발표",
+        "tag": "KR",
+        "body": "시프트업이 개발하고 레벨 인피니트가 주관하는 '승리의 여신: 니케' 세 번째 오케스트라 공연 '에코즈 오브 이터너티'가 12월 9일 발표됐다. 공연은 2027년 3월 20~21일 고양아람누리 아람극장에서 3회 열리며, 예매는 12월 15일 20시 멜론티켓에서 시작한다.",
+        "sourceUrl": "https://www.gamemeca.com/view.php?gid=1785180"
+      },
+      {
+        "emoji": "🎪",
+        "title": "한국콘텐츠진흥원 '2026 코리아 인디게임 쇼케이스' 개최(12/8~10)",
+        "tag": "KR",
+        "body": "한국콘텐츠진흥원이 12월 8~10일 그래비티 조선 서울 판교에서 '2026 코리아 인디게임 쇼케이스'를 열어 인디게임 20종을 선보였다. 첫날인 8일은 비즈니스 데이로 운영했다.",
+        "sourceUrl": "https://www.gamemeca.com/view.php?gid=1785094"
+      },
+      {
+        "emoji": "📱",
+        "title": "TGA 2026 '최고의 모바일 게임'에 넷이즈 'Where Winds Meet'",
+        "tag": "GL",
+        "body": "12월 10일(현지시간) 열린 더 게임 어워드 2026에서 넷이즈 Everstone Studio의 'Where Winds Meet'이 '최고의 모바일 게임' 부문을 수상했다. 넷이즈가 직접 개발한 게임의 첫 TGA 수상이다.",
+        "sourceUrl": "https://technode.com/2026/12/11/neteases-where-winds-meet-wins-best-mobile-game-at-the-game-awards/"
+      },
+      {
+        "emoji": "🌟",
+        "title": "'붕괴: 스타레일' x '파이널 판타지 7 리메이크' 시리즈 컬래버 발표",
+        "tag": "GL",
+        "body": "호요버스가 TGA 2026에서 '붕괴: 스타레일'과 '파이널 판타지 7 리메이크' 시리즈의 컬래버를 발표했다. 컬래버는 2027년 3분기에 진행할 예정이다.",
+        "sourceUrl": "https://www.gamemeca.com/view.php?gid=1785356"
+      }
+    ]
+  }
+}
